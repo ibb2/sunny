@@ -1,3 +1,4 @@
+using Microsoft.Maui.Platforms.MacOS.Handlers;
 using Microsoft.Maui.Platforms.MacOS.Hosting;
 using Microsoft.Maui.Platforms.MacOS.Essentials;
 
@@ -10,7 +11,9 @@ public static class MauiProgram
 		var builder = MauiApp.CreateBuilder();
 		builder
 			.UseMauiAppMacOS<App>()
-			.AddMacOSEssentials();
+			.AddMacOSEssentials()
+			.ConfigureMauiHandlers(handlers =>
+				handlers.AddHandler<FlyoutPage, NativeSidebarFlyoutPageHandler>());
 
 		return builder.Build();
 	}
