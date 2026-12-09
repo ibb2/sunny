@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_BundleResourceWithLogicalName Include="obj/Debug/net11.0-macos/osx-arm64/unpack/Microsoft.Maui.Platforms.MacOS/BundleResource/MauiMenuBar.bundle/Contents/Info.plist">
+      <Optimize>false</Optimize>
+      <IsOriginalResource>true</IsOriginalResource>
+      <LogicalName>MauiMenuBar.bundle/Contents/Info.plist</LogicalName>
+      <BundledInAssembly>/Users/ibrahim/.nuget/packages/microsoft.maui.platforms.macos/0.1.0-preview.16.26607.2/lib/net11.0-macos27.2/Microsoft.Maui.Platforms.MacOS.dll</BundledInAssembly>
+    </_BundleResourceWithLogicalName>
+    <_BundleResourceWithLogicalName Include="obj/Debug/net11.0-macos/osx-arm64/unpack/Microsoft.Maui.Platforms.MacOS/BundleResource/MauiMenuBar.bundle/Contents/Resources/de.lproj/MenuBar.strings">
+      <Optimize>false</Optimize>
+      <IsOriginalResource>true</IsOriginalResource>
+      <LogicalName>MauiMenuBar.bundle/Contents/Resources/de.lproj/MenuBar.strings</LogicalName>
+      <BundledInAssembly>/Users/ibrahim/.nuget/packages/microsoft.maui.platforms.macos/0.1.0-preview.16.26607.2/lib/net11.0-macos27.2/Microsoft.Maui.Platforms.MacOS.dll</BundledInAssembly>
+    </_BundleResourceWithLogicalName>
+    <_BundleResourceWithLogicalName Include="obj/Debug/net11.0-macos/osx-arm64/unpack/Microsoft.Maui.Platforms.MacOS/BundleResource/MauiMenuBar.bundle/Contents/Resources/en.lproj/MenuBar.strings">
+      <Optimize>false</Optimize>
+      <IsOriginalResource>true</IsOriginalResource>
+      <LogicalName>MauiMenuBar.bundle/Contents/Resources/en.lproj/MenuBar.strings</LogicalName>
+      <BundledInAssembly>/Users/ibrahim/.nuget/packages/microsoft.maui.platforms.macos/0.1.0-preview.16.26607.2/lib/net11.0-macos27.2/Microsoft.Maui.Platforms.MacOS.dll</BundledInAssembly>
+    </_BundleResourceWithLogicalName>
+    <_BundleResourceWithLogicalName Include="obj/Debug/net11.0-macos/osx-arm64/unpack/Microsoft.Maui.Platforms.MacOS/BundleResource/MauiMenuBar.bundle/Contents/Resources/fr.lproj/MenuBar.strings">
+      <Optimize>false</Optimize>
+      <IsOriginalResource>true</IsOriginalResource>
+      <LogicalName>MauiMenuBar.bundle/Contents/Resources/fr.lproj/MenuBar.strings</LogicalName>
+      <BundledInAssembly>/Users/ibrahim/.nuget/packages/microsoft.maui.platforms.macos/0.1.0-preview.16.26607.2/lib/net11.0-macos27.2/Microsoft.Maui.Platforms.MacOS.dll</BundledInAssembly>
+    </_BundleResourceWithLogicalName>
+    <_BundleResourceWithLogicalName Include="obj/Debug/net11.0-macos/osx-arm64/unpack/Microsoft.Maui.Platforms.MacOS/BundleResource/MauiMenuBar.bundle/Contents/Resources/nl.lproj/MenuBar.strings">
+      <Optimize>false</Optimize>
+      <IsOriginalResource>true</IsOriginalResource>
+      <LogicalName>MauiMenuBar.bundle/Contents/Resources/nl.lproj/MenuBar.strings</LogicalName>
+      <BundledInAssembly>/Users/ibrahim/.nuget/packages/microsoft.maui.platforms.macos/0.1.0-preview.16.26607.2/lib/net11.0-macos27.2/Microsoft.Maui.Platforms.MacOS.dll</BundledInAssembly>
+    </_BundleResourceWithLogicalName>
+  </ItemGroup>
+</Project>

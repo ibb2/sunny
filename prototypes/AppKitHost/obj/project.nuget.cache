@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "tSS+j3oEVS4=",
+  "success": true,
+  "projectFilePath": "/Users/ibrahim/Developer/Code/seeitsnative/prototypes/AppKitHost/AppKitHost.csproj",
+  "expectedPackageFiles": [
+    "/Users/ibrahim/.nuget/packages/microsoft.extensions.configuration/11.0.0/microsoft.extensions.configuration.11.0.0.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.extensions.dependencyinjection/11.0.0/microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.extensions.logging/11.0.0/microsoft.extensions.logging.11.0.0.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.controls/11.0.10/microsoft.maui.controls.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.controls.build.tasks/11.0.10/microsoft.maui.controls.build.tasks.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.controls.core/11.0.10/microsoft.maui.controls.core.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.controls.xaml/11.0.10/microsoft.maui.controls.xaml.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.core/11.0.10/microsoft.maui.core.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.essentials/11.0.10/microsoft.maui.essentials.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.graphics/11.0.10/microsoft.maui.graphics.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.platforms.macos/0.1.0-preview.16.26607.2/microsoft.maui.platforms.macos.0.1.0-preview.16.26607.2.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.platforms.macos.essentials/0.1.0-preview.16.26607.2/microsoft.maui.platforms.macos.essentials.0.1.0-preview.16.26607.2.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.maui.resizetizer/11.0.10/microsoft.maui.resizetizer.11.0.10.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.net.illink.tasks/11.0.1/microsoft.net.illink.tasks.11.0.1.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.netcore.app.runtime.osx-arm64/11.0.1/microsoft.netcore.app.runtime.osx-arm64.11.0.1.nupkg.sha512",
+    "/Users/ibrahim/.nuget/packages/microsoft.aspnetcore.app.runtime.osx-arm64/11.0.1/microsoft.aspnetcore.app.runtime.osx-arm64.11.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
